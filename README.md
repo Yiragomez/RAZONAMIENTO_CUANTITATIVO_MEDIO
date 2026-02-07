@@ -1,0 +1,2 @@
+# RAZONAMIENTO_CUANTITATIVO_MEDIO
+Material de Apoyo 2
